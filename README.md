@@ -1,50 +1,41 @@
-# Welcome to your Expo app 👋
+# Estoque Rapeh (Expo + React Native)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aplicativo Android para controle de estoque da **Rapeh.com**.  
+O sistema registra **unidades** de:
+- **Tubos vazios (embalagem)**
+- **Adesivos**
+- **Rapés (tubos prontos) por tipo** — Tsunu, Paricá, Samaúma, Menta, Veia de Pajé, Samsara, 7 Ervas, Murici, Mulateiro, Rainha da Floresta, Pixurí, Cumarú, Anis Estrelado, Sansara.
 
-## Get started
+> Observação: O app **não trabalha com gramas**. Todo controle é feito **em unidades**.
 
-1. Install dependencies
+---
 
-   ```bash
-   npm install
-   ```
+## Funcionalidades
 
-2. Start the app
+- **Home**: totais de Tubos vazios e Adesivos + lista de Rapés por tipo.
+- **Adicionar / Remover**: seleciona **Produto → (Tipo, se Rapé) → Quantidade**.
+- **Proteção contra negativo** nas remoções.
+- **Persistência local** (offline). Padrão com **AsyncStorage**; opção de **SQLite** local.
 
-   ```bash
-   npx expo start
-   ```
+---
 
-In the output, you'll find options to open the app in a
+## Tecnologias
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- **Expo 53**, **React Native**
+- **React Navigation** (stack)
+- **AsyncStorage** (persistência local). Opcional: **expo-sqlite**
+- Estilo **dark** (compatível com Expo Go)
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+---
 
-## Get a fresh project
+## Executando o projeto
 
-When you're ready, run:
+Pré-requisitos:
+- Node.js + npm
+- App **Expo Go** instalado no Android
+
+Comandos:
 
 ```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+npm install
+npx expo start -c
